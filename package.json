@@ -47,7 +47,7 @@
     "openapi-typescript": "^7.6.1",
     "postcss": "^8.4.49",
     "prettier": "^3.4.2",
-    "prettier-plugin-svelte": "3.4.0",
+    "prettier-plugin-svelte": "3.5.2",
     "prettier-plugin-tailwindcss": "^0.6.9",
     "prismjs": "^1.29.0",
     "storyblok": "^3.35.2",
