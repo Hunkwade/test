@@ -33,7 +33,7 @@
     "@tailwindcss/typography": "^0.5.15",
     "@types/matter-js": "^0.18.5",
     "@types/prismjs": "^1.26.5",
-    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/eslint-plugin": "^8.59.3",
     "@typescript-eslint/parser": "^8.18.0",
     "autoprefixer": "^10.4.20",
     "class-variance-authority": "^0.7.1",
